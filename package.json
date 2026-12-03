@@ -18,7 +18,8 @@
         "url": "https://github.com/igoramadas/country-linkify.git"
     },
     "engines": {
-        "node": ">= 20.0"
+        "bun": ">= 1.4",
+        "node": ">= 22.0"
     },
     "scripts": {
         "prepublishOnly": "./node_modules/.bin/tsc --removeComments",
@@ -48,5 +49,8 @@
         "arrowParens": "always",
         "bracketSpacing": false,
         "printWidth": 250
+    },
+    "reviewAgents": {
+        "ready": "@coderabbitai"
     }
 }
