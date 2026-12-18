@@ -1,6 +1,6 @@
 {
     "name": "country-linkify",
-    "version": "26.411.11020",
+    "version": "26.515.10202",
     "description": "Simple service to redirect links based on the client's country.",
     "keywords": [
         "bit.ly",
@@ -26,20 +26,20 @@
         "start": "node lib/start.js"
     },
     "dependencies": {
-        "anyhow": "^4.0.0",
+        "anyhow": "^4.0.2",
         "bent": "^7.3.12",
         "bitecache": "^2.0.0",
         "chalk": "^4.1.2",
-        "express": "^5.2.1",
-        "jaul": "^1.7.1",
+        "express": "^5.3.0",
+        "jaul": "^2.0.0",
         "lodash": "^4.18.1",
         "setmeup": "^2.1.1"
     },
     "devDependencies": {
         "@types/express": "^5.0.6",
-        "@types/lodash": "^4.17.25",
-        "@types/node": "^26.6.4",
-        "typescript": "^7.0.2"
+        "@types/lodash": "^4.17.28",
+        "@types/node": "^26.6.12",
+        "typescript": "^7.1.2"
     },
     "prettier": {
         "trailingComma": "none",
